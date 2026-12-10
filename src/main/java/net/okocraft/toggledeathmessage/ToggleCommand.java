@@ -3,11 +3,12 @@ package net.okocraft.toggledeathmessage;
 import com.mojang.brigadier.Command;
 import io.papermc.paper.command.brigadier.CommandSourceStack;
 import io.papermc.paper.command.brigadier.Commands;
-import java.util.List;
 import net.kyori.adventure.text.Component;
 import net.kyori.adventure.text.format.NamedTextColor;
 import org.bukkit.entity.Player;
 import org.jspecify.annotations.Nullable;
+
+import java.util.List;
 
 final class ToggleCommand {
 

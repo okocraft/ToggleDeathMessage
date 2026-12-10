@@ -2,12 +2,13 @@ package net.okocraft.toggledeathmessage;
 
 import io.papermc.paper.plugin.lifecycle.event.types.LifecycleEvents;
 import io.papermc.paper.threadedregions.scheduler.ScheduledTask;
+import org.bukkit.plugin.java.JavaPlugin;
+import org.jspecify.annotations.Nullable;
+
 import java.io.IOException;
 import java.nio.file.Path;
 import java.util.concurrent.TimeUnit;
 import java.util.logging.Level;
-import org.bukkit.plugin.java.JavaPlugin;
-import org.jspecify.annotations.Nullable;
 
 public final class ToggleDeathMessagePlugin extends JavaPlugin {
 
