@@ -1,5 +1,5 @@
-name: ${project.artifactId}
-version: ${project.version}
+name: ToggleDeathMessage
+version: ${projectVersion}
 main: net.okocraft.toggledeathmessage.ToggleDeathMessagePlugin
 author: LazyGon
 api-version: '26.1'

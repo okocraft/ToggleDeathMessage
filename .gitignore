@@ -55,3 +55,9 @@ hs_err_pid*
 .idea/
 .factorypath
 *.iml
+### Gradle ###
+.gradle
+**/build/
+!src/**/build/
+!gradle-wrapper.jar
+/run
